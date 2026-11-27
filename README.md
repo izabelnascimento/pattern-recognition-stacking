@@ -2,7 +2,7 @@
 
 A Pattern Recognition course project that compares five classifiers on ten public datasets. The experiment measures whether a stacking ensemble improves classification quality and how much training time it adds.
 
-- [Project presentation (PowerPoint)](https://docs.google.com/presentation/d/11cno2w9LME9wclFXbtg6OMuGUUvDB6gU/edit?rtpof=true)
+- [Project presentation (PowerPoint)](https://docs.google.com/presentation/d/1txfq_Kq_No9fg8vNZnKOUgOmPdp76Dwk/edit?usp=drive_link&ouid=102480255805643336608&rtpof=true&sd=true)
 - [Experiment architecture (Lucidchart)](https://lucid.app/lucidchart/d013aff7-1d38-4d0b-95bd-a5e771e62c75/edit?page=jJZHimtNuE0X0)
 - [Stacking architecture in detail (Lucidchart)](https://lucid.app/lucidchart/d013aff7-1d38-4d0b-95bd-a5e771e62c75/edit?page=JltUdxtw4ZL40)
 
