@@ -8,6 +8,8 @@ A Pattern Recognition course project that compares five classifiers on ten publi
 
 ## Architecture
 
+![Architecture overview of the pattern recognition experiment](arquitetura.png)
+
 The notebook loads three datasets from scikit-learn and seven from local CSV files. Each dataset uses the same ten stratified outer folds for all five classifiers: K-nearest neighbors (KNN), an RBF support vector machine (SVM-RBF), Random Forest, a multilayer perceptron (MLP), and stacking. The KNN, SVM-RBF, and MLP pipelines fit feature standardization on their training data.
 
 The stacking ensemble has two levels:
