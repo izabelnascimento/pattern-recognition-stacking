@@ -7,15 +7,15 @@
     "Núcleos disponíveis ao processo": "12",
     "Frequência do processador": "4,47 GHz (máxima)",
     "Memória RAM total": "31,0 GiB",
-    "Memória RAM disponível no início": "20,3 GiB",
+    "Memória RAM disponível no início": "15,2 GiB",
     "GPU": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running. (não utilizada: os modelos do scikit-learn executam em CPU)"
   },
   "Software": {
-    "Sistema operacional": "Ubuntu 22.04.5 LTS (kernel 6.8.0-138-generic)",
+    "Sistema operacional": "Ubuntu 22.04.5 LTS (kernel 6.8.0-149-generic)",
     "Python": "3.10.12 (CPython; compilado com GCC 11.4.0)",
     "Interface de execução": "Jupyter (ipykernel)",
     "Ambiente Python": "instalação do sistema",
-    "Álgebra linear e paralelismo": "openmp, via scikit-learn (12 threads); openmp (10 threads); openblas 0.3.27, via NumPy (12 threads); openblas 0.3.28, via SciPy (12 threads)",
+    "Álgebra linear e paralelismo": "openblas 0.3.28, via SciPy (12 threads); openmp (10 threads); openmp, via scikit-learn (12 threads); openblas 0.3.27, via NumPy (12 threads)",
     "Variáveis de limite de threads": "nenhuma definida"
   },
   "Bibliotecas": {
@@ -31,96 +31,96 @@
     "ipykernel": "7.3.0"
   },
   "Execução": {
-    "Início da execução": "17/11/2026 21:51:51 (UTC-0300)",
-    "Fim da execução": "17/11/2026 21:56:20 (UTC-0300), início da montagem deste relatório",
-    "Duração total": "4 min 30 s",
-    "Duração da validação cruzada": "3 min 43 s",
+    "Início da execução": "26/11/2026 21:42:32 (UTC-0300)",
+    "Fim da execução": "26/11/2026 21:45:25 (UTC-0300), início da montagem deste relatório",
+    "Duração total": "2 min 53 s",
+    "Duração da validação cruzada": "2 min 38 s",
     "Processos paralelos": "12 (N_JOBS = -1: todos os núcleos disponíveis)",
     "Avaliações realizadas": "500 (10 bases x 5 modelos x 10 partições)",
     "Semente aleatória": "42",
-    "Pico de memória (processo principal)": "1.183 MiB (sem os processos paralelos)"
+    "Pico de memória (processo principal)": "1.172 MiB (sem os processos paralelos)"
   },
   "Duração por etapa (s)": {
-    "Configuração e registro do ambiente": 32.725,
-    "Carga das bases de dados": 4.026,
-    "Definição dos modelos e das métricas": 1.664,
-    "Validação cruzada (treino, predição e métricas)": 222.676,
-    "Consolidação e testes de hipótese": 3.46,
-    "Geração das figuras": 3.269,
-    "Preparação do conteúdo do relatório": 1.817,
-    "Gravação do arquivo PDF": 0.596
+    "Configuração e registro do ambiente": 6.19,
+    "Carga das bases de dados": 0.143,
+    "Definição dos modelos e das métricas": 0.351,
+    "Validação cruzada (treino, predição e métricas)": 157.569,
+    "Consolidação e testes de hipótese": 2.831,
+    "Geração das figuras": 4.265,
+    "Preparação do conteúdo do relatório": 1.153,
+    "Gravação do arquivo PDF": 0.442
   },
-  "Duração total com o relatório (s)": 270.233,
+  "Duração total com o relatório (s)": 172.943,
   "Tempo de parede da validação cruzada (s)": {
     "New Thyroid": {
-      "KNN": 3.525,
-      "SVM-RBF": 1.571,
-      "Random Forest": 1.457,
-      "MLP": 2.055,
-      "Híbrido (Stacking)": 7.048
+      "KNN": 2.336,
+      "SVM-RBF": 0.894,
+      "Random Forest": 0.557,
+      "MLP": 1.028,
+      "Híbrido (Stacking)": 4.363
     },
     "Wine": {
-      "KNN": 0.094,
-      "SVM-RBF": 0.16,
-      "Random Forest": 1.241,
-      "MLP": 0.984,
-      "Híbrido (Stacking)": 6.838
+      "KNN": 0.22,
+      "SVM-RBF": 0.138,
+      "Random Forest": 1.047,
+      "MLP": 0.62,
+      "Híbrido (Stacking)": 7.324
     },
     "Breast Cancer": {
-      "KNN": 0.119,
-      "SVM-RBF": 0.181,
-      "Random Forest": 1.605,
-      "MLP": 2.288,
-      "Híbrido (Stacking)": 8.853
+      "KNN": 0.157,
+      "SVM-RBF": 0.242,
+      "Random Forest": 1.853,
+      "MLP": 2.57,
+      "Híbrido (Stacking)": 8.126
     },
     "Digits": {
-      "KNN": 0.152,
-      "SVM-RBF": 1.837,
-      "Random Forest": 2.991,
-      "MLP": 5.799,
-      "Híbrido (Stacking)": 25.607
+      "KNN": 0.117,
+      "SVM-RBF": 1.651,
+      "Random Forest": 2.729,
+      "MLP": 5.538,
+      "Híbrido (Stacking)": 19.461
     },
     "Pima Diabetes": {
-      "KNN": 0.21,
-      "SVM-RBF": 0.5,
-      "Random Forest": 2.544,
-      "MLP": 12.94,
-      "Híbrido (Stacking)": 11.983
+      "KNN": 0.088,
+      "SVM-RBF": 0.258,
+      "Random Forest": 1.287,
+      "MLP": 5.545,
+      "Híbrido (Stacking)": 5.115
     },
     "Sonar": {
-      "KNN": 0.158,
-      "SVM-RBF": 0.206,
-      "Random Forest": 1.732,
-      "MLP": 1.339,
-      "Híbrido (Stacking)": 9.225
+      "KNN": 0.053,
+      "SVM-RBF": 0.094,
+      "Random Forest": 0.715,
+      "MLP": 0.637,
+      "Híbrido (Stacking)": 4.441
     },
     "Ionosphere": {
-      "KNN": 0.065,
-      "SVM-RBF": 0.166,
-      "Random Forest": 1.478,
-      "MLP": 2.451,
-      "Híbrido (Stacking)": 7.31
+      "KNN": 0.042,
+      "SVM-RBF": 0.092,
+      "Random Forest": 0.744,
+      "MLP": 1.137,
+      "Híbrido (Stacking)": 4.639
     },
     "Banknote": {
-      "KNN": 0.073,
-      "SVM-RBF": 0.164,
-      "Random Forest": 1.651,
-      "MLP": 3.094,
-      "Híbrido (Stacking)": 9.191
+      "KNN": 0.042,
+      "SVM-RBF": 0.123,
+      "Random Forest": 0.988,
+      "MLP": 1.505,
+      "Híbrido (Stacking)": 5.588
     },
     "Seeds": {
-      "KNN": 0.077,
-      "SVM-RBF": 0.134,
-      "Random Forest": 1.173,
-      "MLP": 2.316,
-      "Híbrido (Stacking)": 7.295
+      "KNN": 0.041,
+      "SVM-RBF": 0.093,
+      "Random Forest": 0.466,
+      "MLP": 1.034,
+      "Híbrido (Stacking)": 3.549
     },
     "Phoneme": {
-      "KNN": 0.177,
-      "SVM-RBF": 6.147,
-      "Random Forest": 5.596,
-      "MLP": 21.081,
-      "Híbrido (Stacking)": 37.741
+      "KNN": 0.083,
+      "SVM-RBF": 3.965,
+      "Random Forest": 3.456,
+      "MLP": 14.194,
+      "Híbrido (Stacking)": 36.545
     }
   }
 }
